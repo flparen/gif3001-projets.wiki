@@ -1,0 +1,26 @@
+# Topologie de GNS3
+Une installation réussie de GNS3 nécessite **trois** choses:
+
+1. GNS3 GUI: Le client GNS3 avec une interface graphique pour construire et gérer la simulation. Disponible en téléchargement sur le site GNS3. (Requiert la création d'un compte)
+2. VM GNS3: Le serveur GNS3 où sont exécuté les images de routeurs, PC et réseautique entre les appareils virtualisés. Cette VM utilise Ubuntu 18, et est déjà configuré pour offrir tous les services nécessaires pour GNS3. Disponible en téléchargement sur le site GNS3. Lorsque décompressé, fichier téléchargé sera  "GNS3 VM.ova"
+3. VMWare: Logiciel de virtualisation pour exécuter la VM GNS3. Dans notre cas nous utiliserons VMWare Workstation player. Disponible en téléchargement sur le site de VMWare
+
+# Installation
+
+1. Téléchargez les fichiers nécessaires, soit: [GNS3](https://www.gns3.com/software/download), [GNS3 VM](https://www.gns3.com/software/download-vm) et [VMWare](https://www.vmware.com/ca/products/workstation-player.html).
+2. Installez VMware Workstation Player.
+3. Dans VMWare, ouvrez le fichier de GNS3 VM en appuyant sur **CTRL+O** et sélectionnant le fichier **_.ova_**
+4. Installez GNS3 en vous assurant d'inclure GNS3 VM dans la section **_choose components_** et VMware Workstation lorsque demandé.
+5. L'installation du toolbox de Solar-Winds est facultatif.
+
+# Configuration
+
+## Configurer GNS3 pour utiliser VMware
+Si vous ne l'avez pas fait durant l'installation de GNS3, vous pouvez aussi configurer GNS3 pour utiliser la GSN3-VM à partir du **_setup wizzard_** lors du premier lancement, ou encore dans les paramètres en appuyant sur **CTRL+SHIFT+P** et naviguant vers GNS3 VM.
+
+1. Assurez-vous que GNS3 VM est coché.
+2. Sélectionnez comme **_Virtualization Engine_** "_VMware Workstation/player_".
+3. **_VM name_** doit représenter la VM de GNS3 que vous avez importé précédemment dans VMware avec le fichier **_.ova_**
+
+## Importer des appareils
+
