@@ -5,6 +5,8 @@ Une installation réussie de GNS3 nécessite **trois** choses:
 2. VM GNS3: Le serveur GNS3 où sont exécuté les images de routeurs, PC et réseautique entre les appareils virtualisés. Cette VM utilise Ubuntu 18, et est déjà configuré pour offrir tous les services nécessaires pour GNS3. Disponible en téléchargement sur le site GNS3. Lorsque décompressé, fichier téléchargé sera  "GNS3 VM.ova"
 3. VMWare: Logiciel de virtualisation pour exécuter la VM GNS3. Dans notre cas nous utiliserons VMWare Workstation player. Disponible en téléchargement sur le site de VMWare
 
+![Topologie de GNS3 sur une machine](https://github.com/flparen/gif3001-projets/blob/master/topologie_gns3.png)
+
 # Installation
 
 1. Téléchargez les fichiers d'installation nécessaires, soit: [GNS3](https://www.gns3.com/software/download), [GNS3 VM pour VMware](https://www.gns3.com/software/download-vm) et [VMWare Workstation Player](https://www.vmware.com/ca/products/workstation-player.html).
