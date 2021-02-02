@@ -25,7 +25,7 @@ Si vous ne l'avez pas fait durant l'installation de GNS3, vous pouvez aussi conf
 3. **_VM name_** doit représenter la VM de GNS3 que vous avez importé précédemment dans VMware avec le fichier **_.ova_**
 
 ## Importer des appareils
-1. Dans le menu de gauche, cliques sur **+New Template*.
+1. Dans le menu de gauche, cliques sur **+New Template**.
 
 ![](https://github.com/flparen/gif3001-projets/blob/master/ajout_appareil_1.png)
 
