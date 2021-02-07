@@ -21,10 +21,10 @@ Une installation de GNS3 sous Windows et MacOS nécessite **trois** composantes 
 # Configuration
 
 ## Configurer GNS3 pour utiliser VMware
-Si vous ne l'avez pas fait durant l'installation de GNS3, vous pouvez aussi configurer GNS3 pour utiliser la GSN3-VM à partir du **_setup wizzard_** lors du premier lancement, ou encore dans les paramètres en appuyant sur **CTRL+SHIFT+P** et naviguant vers GNS3 VM.
+Si vous ne l'avez pas fait durant l'installation de GNS3, vous pouvez aussi configurer GNS3 pour utiliser la GSN3-VM à partir du **_setup wizzard_** lors du premier lancement, ou encore dans les paramètres en appuyant sur **CTRL+SHIFT+P** (**CMD+SHIFT+P**) et naviguant vers GNS3 VM.
 
 1. Assurez-vous que GNS3 VM est coché.
-2. Sélectionnez comme **_Virtualization Engine_** "_VMware Workstation/player_".
+2. Sélectionnez comme **_Virtualization Engine_** "_VMware Workstation/player_" (Windows) ou "VMware Fusion" (MacOS).
 3. **_VM name_** doit représenter la VM de GNS3 que vous avez importé précédemment dans VMware avec le fichier **_.ova_**
 
 ## Importer des appareils
