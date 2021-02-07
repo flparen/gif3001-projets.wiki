@@ -5,9 +5,10 @@ Une installation de GNS3 sous Windows et MacOS nécessite **trois** composantes 
 2. VM GNS3: Le serveur GNS3 où sont exécuté les images de routeurs, PC et réseautique entre les appareils virtualisés. Cette VM utilise Ubuntu 18, et est déjà configuré pour offrir tous les services nécessaires pour GNS3. Disponible en téléchargement sur le site GNS3. Lorsque décompressé, fichier téléchargé sera "GNS3 VM.ova"
 3. VMware: Logiciel de virtualisation pour exécuter la VM GNS3. Dans notre cas nous utiliserons VMware Workstation player. Disponible en téléchargement sur le site de VMWare
 
-**Si votre poste de travail est sous Linux**, il n'est pas nécessaire d'installer de VM GNS3 ou VMware. Les instructions sont disponibles sur le site GNS3: [GNS3 Linux install](https://docs.gns3.com/docs/getting-started/installation/linux/)
-
 ![Topologie de GNS3 sur une machine](https://github.com/flparen/gif3001-projets/blob/master/topologie_gns3.png)
+
+
+**Si votre poste de travail est sous Linux**, il n'est pas nécessaire d'installer de VM GNS3 ou VMware. Les instructions sont disponibles sur le site GNS3: [GNS3 Linux install](https://docs.gns3.com/docs/getting-started/installation/linux/)
 
 # Installation
 
