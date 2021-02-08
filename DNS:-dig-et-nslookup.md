@@ -7,7 +7,7 @@ Le programme `nslookup` permet d'interroger le DNS et est installé par défaut 
 
 Par défaut, nslookup interroge le DNS pour un record A et AAAA 
 
-    C:\> nslookup www.google.com                                                                                         
+    C:\> nslookup www.google.com                                                                                        
     Server:  gw
     Address:  192.168.31.1
 
