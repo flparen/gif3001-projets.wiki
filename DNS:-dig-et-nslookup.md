@@ -1,13 +1,15 @@
-# dig
+# dig (MacOS, Linux)
 
-# nslookup 
+
+# nslookup (Windows) 
 
 Le programme `nslookup` permet d'interroger le DNS et est installé par défaut sous Windows.
 
-    C:\> nslookup www.gelgif.ulaval.ca                                                                                   
-    Server:  gw
+* Par défaut, nslookup interroge le DNS pour un record A et AAAA 
+    C:\> nslookup www.google.com                                                                                         Server:  gw.beon.ca
     Address:  192.168.31.1
-    
+
     Non-authoritative answer:
-    Name:    www.gelgif.ulaval.ca
-    Address:  132.203.210.123
+    Name:    www.google.com
+    Addresses:  2607:f8b0:4020:805::2004
+          172.217.13.100
