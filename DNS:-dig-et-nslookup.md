@@ -6,7 +6,8 @@
 Le programme `nslookup` permet d'interroger le DNS et est installé par défaut sous Windows.
 
 * Par défaut, nslookup interroge le DNS pour un record A et AAAA 
-    C:\> nslookup www.google.com                                                                                         Server:  gw.beon.ca
+    C:\> nslookup www.google.com                                                                                         
+    Server:  gw
     Address:  192.168.31.1
 
     Non-authoritative answer:
