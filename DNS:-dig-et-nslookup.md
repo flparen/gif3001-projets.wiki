@@ -23,7 +23,7 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
     ;; MSG SIZE  rcvd: 58
 
 
-### Lorsqu'on ajoute l'argument `ns` à dig, pour afficher les serveurs de nom autoritaires.
+### On utilise l'argument `ns` avec dig, pour afficher les serveurs de nom autoritaires.
 
     $dig google.ca ns
     ;; Got answer:
@@ -45,6 +45,29 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
     ;; SERVER: 192.168.0.1#53(192.168.0.1)
     ;; WHEN: Tue Feb 09 09:38:23 EST 2021
     ;; MSG SIZE  rcvd: 120
+
+
+### On utilise l'argument `@serveur-de-nom` avec dig, pour interroger un serveur de nom spécifique.
+
+    $dig www.google.ca @ns1.google.com
+
+    ;; Got answer:
+    ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 4627
+    ;; flags: qr aa rd; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+    ;; WARNING: recursion requested but not available
+    
+    ;; OPT PSEUDOSECTION:
+    ; EDNS: version: 0, flags:; udp: 512
+    ;; QUESTION SECTION:
+    ;www.google.ca.                 IN      A
+    
+    ;; ANSWER SECTION:
+    www.google.ca.          300     IN      A       172.217.13.99
+
+    ;; Query time: 20 msec
+    ;; SERVER: 216.239.32.10#53(216.239.32.10)
+    ;; WHEN: Tue Feb 09 09:48:07 EST 2021
+    ;; MSG SIZE  rcvd: 58
 
 # nslookup (Windows) 
 
