@@ -101,7 +101,7 @@ Le programme `nslookup` permet d'interroger le DNS et est installé par défaut 
             default TTL = 60 (1 min)
 
 
-#### On utilise l'argument `@serveur-de-nom` avec nslookup pour interroger un serveur de nom spécifique.
+#### On utilise l'argument `serveur-de-nom` avec nslookup pour interroger un serveur de nom spécifique.
 
     C:\>nslookup www.google.ca ns1.google.com
     Server:  ns1.google.com
