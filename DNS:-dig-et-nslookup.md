@@ -73,7 +73,7 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
 
 Le programme `nslookup` permet d'interroger le DNS et est installé par défaut sous Windows.
 
-### Par défaut, nslookup interroge le DNS pour un record A et AAAA 
+### Par défaut, nslookup interroge le DNS pour un record A et AAAA (ipv4 et v6).
 
     C:\> nslookup www.google.com                                                                                        
     Server:  mynetwork
