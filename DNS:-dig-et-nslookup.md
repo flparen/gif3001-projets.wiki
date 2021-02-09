@@ -23,7 +23,7 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
     ;; MSG SIZE  rcvd: 58
 
 
-### On utilise l'argument `ns` avec dig, pour afficher les serveurs de nom autoritaires.
+### On utilise l'argument `ns` avec dig pour afficher les serveurs de nom autoritaires.
 
     $dig google.ca ns
     ;; Got answer:
@@ -47,7 +47,7 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
     ;; MSG SIZE  rcvd: 120
 
 
-### On utilise l'argument `@serveur-de-nom` avec dig, pour interroger un serveur de nom spécifique.
+### On utilise l'argument `@serveur-de-nom` avec dig pour interroger un serveur de nom spécifique.
 
     $dig www.google.ca @ns1.google.com
 
