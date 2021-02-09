@@ -16,7 +16,7 @@ Une installation de GNS3 sous Windows et MacOS nécessite **trois** composantes 
 2. Installez VMware Workstation Player.
 3. Dans VMWare, ouvrez le fichier de GNS3 VM en appuyant sur **CTRL+O** et sélectionnant le fichier **_.ova_**
 4. Installez GNS3 en vous assurant d'inclure GNS3 VM dans la section **_choose components_** et VMware Workstation lorsque demandé.
-5. L'installation du toolbox de Solar-Winds est facultatif.
+5. L'installation du toolbox de Solar-Winds est facultative.
 
 # Configuration
 
