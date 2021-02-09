@@ -2,7 +2,7 @@
 
 Le programme `dig` permet d'interroger le DNS et est installé par défaut sous MacOS/Linux.
 
-### Par défaut, dig interroge le DNS pour un record A et AAAA (ipv4 et v6).
+#### Par défaut, dig interroge le DNS pour un record A et AAAA (ipv4 et v6).
 
     $dig www.google.ca
     ;; Got answer:
@@ -23,7 +23,7 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
     ;; MSG SIZE  rcvd: 58
 
 
-### On utilise l'argument `ns` avec dig pour afficher les serveurs de nom autoritaires.
+#### On utilise l'argument `ns` avec dig pour afficher les serveurs de nom autoritaires.
 
     $dig google.ca ns
     ;; Got answer:
@@ -47,7 +47,7 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
     ;; MSG SIZE  rcvd: 120
 
 
-### On utilise l'argument `@serveur-de-nom` avec dig pour interroger un serveur de nom spécifique.
+#### On utilise l'argument `@serveur-de-nom` avec dig pour interroger un serveur de nom spécifique.
 
     $dig www.google.ca @ns1.google.com
 
@@ -73,7 +73,7 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
 
 Le programme `nslookup` permet d'interroger le DNS et est installé par défaut sous Windows.
 
-### Par défaut, nslookup interroge le DNS pour un record A et AAAA (ipv4 et v6).
+#### Par défaut, nslookup interroge le DNS pour un record A et AAAA (ipv4 et v6).
 
     C:\> nslookup www.google.com                                                                                        
     Server:  mynetwork
@@ -85,7 +85,7 @@ Le programme `nslookup` permet d'interroger le DNS et est installé par défaut 
           172.217.13.100
 
 
-### On utilise l'argument `-type=ns` avec nslookup pour afficher les serveurs de nom autoritaires.
+#### On utilise l'argument `-type=ns` avec nslookup pour afficher les serveurs de nom autoritaires.
 
     C:\>nslookup -type=ns www.google.ca
     Default Server:  mynetwork
@@ -101,7 +101,7 @@ Le programme `nslookup` permet d'interroger le DNS et est installé par défaut 
             default TTL = 60 (1 min)
 
 
-### On utilise l'argument `@serveur-de-nom` avec nslookup pour interroger un serveur de nom spécifique.
+#### On utilise l'argument `@serveur-de-nom` avec nslookup pour interroger un serveur de nom spécifique.
 
     C:\>nslookup www.google.ca ns1.google.com
     Server:  ns1.google.com
