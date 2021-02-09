@@ -73,13 +73,40 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
 
 Le programme `nslookup` permet d'interroger le DNS et est installé par défaut sous Windows.
 
-Par défaut, nslookup interroge le DNS pour un record A et AAAA 
+### Par défaut, nslookup interroge le DNS pour un record A et AAAA 
 
     C:\> nslookup www.google.com                                                                                        
-    Server:  gw
-    Address:  192.168.31.1
+    Server:  mynetwork
+    Address:  192.168.0.1
 
     Non-authoritative answer:
     Name:    www.google.com
     Addresses:  2607:f8b0:4020:805::2004
           172.217.13.100
+
+
+### On utilise l'argument `-type=ns` avec nslookup pour afficher les serveurs de nom autoritaires.
+
+    C:\>nslookup -type=ns www.google.ca
+    Default Server:  mynetwork
+    Address:  192.168.0.1
+    
+    google.ca
+            primary name server = ns1.google.com
+            responsible mail addr = dns-admin.google.com
+            serial  = 356224418
+            refresh = 900 (15 mins)
+            retry   = 900 (15 mins)
+            expire  = 1800 (30 mins)
+            default TTL = 60 (1 min)
+
+
+### On utilise l'argument `@serveur-de-nom` avec nslookup pour interroger un serveur de nom spécifique.
+
+    C:\>nslookup www.google.ca ns1.google.com
+    Server:  ns1.google.com
+    Address:  216.239.32.10
+    
+    Name:    www.google.ca
+    Addresses:  2607:f8b0:4020:805::2003
+              172.217.13.131
