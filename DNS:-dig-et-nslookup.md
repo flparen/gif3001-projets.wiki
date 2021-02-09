@@ -2,7 +2,7 @@
 
 Le programme `dig` permet d'interroger le DNS et est installé par défaut sous MacOS/Linux.
 
-###Par défaut, dig interroge le DNS pour un record A et AAAA (ipv4 et v6).
+### Par défaut, dig interroge le DNS pour un record A et AAAA (ipv4 et v6).
 
     $dig www.google.ca
     ;; Got answer:
@@ -23,7 +23,7 @@ Le programme `dig` permet d'interroger le DNS et est installé par défaut sous 
     ;; MSG SIZE  rcvd: 58
 
 
-###Lorsqu'on ajoute l'argument `ns` à dig, pour afficher les serveurs de nom autoritaires.
+### Lorsqu'on ajoute l'argument `ns` à dig, pour afficher les serveurs de nom autoritaires.
 
     $dig google.ca ns
     ;; Got answer:
