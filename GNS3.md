@@ -32,7 +32,7 @@ Si vous ne l'avez pas fait durant l'installation de GNS3, vous pouvez aussi conf
 
 ![](https://github.com/flparen/gif3001-projets/blob/master/ajout_appareil_1.png)
 
-2. Entrez dans la barre de recherche le nom de l'appareil que vous désirez ajouter.
+2. Entrez dans la barre de recherche le nom de l'appareil que vous désirez ajouter (**ipterm** pour le labo1 et **Cumulus** pour le labo3).
 
 ![](https://github.com/flparen/gif3001-projets/blob/master/ajout_appareil_2.png)
 
