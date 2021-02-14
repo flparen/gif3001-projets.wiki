@@ -1,4 +1,4 @@
-# Utilisation des commandes [ifconfig](https://linux.die.net/man/8/ifconfig) et [_ip addr_](https://linux.die.net/man/8/ip)
+# Configuration IP d'une interface réseau: [ifconfig](https://linux.die.net/man/8/ifconfig) et [_ip addr_](https://linux.die.net/man/8/ip)
 
 ## Visualiser la configuration des interfaces
 
@@ -30,7 +30,7 @@ $ ip addr add 192.168.1.1/24 dev eth0
 ```
 
 
-# Utilisation des commandes [route](https://linux.die.net/man/8/route)/[netstat](https://linux.die.net/man/8/netstat) et [ip route](https://linux.die.net/man/8/ip)
+# Configuration de la table de routage: [route](https://linux.die.net/man/8/route)/[netstat](https://linux.die.net/man/8/netstat) et [ip route](https://linux.die.net/man/8/ip)
 
 ## Visualiser la table de routage IPv4 et IPv6
 #### netstat
