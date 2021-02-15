@@ -15,7 +15,7 @@ $ ip addr show
 - Pour déterminer si un câble est physiquement branché à l'interface, le flag LOWER_UP doit être présent. 
 
 
-## Exemple: Assigner une adresse (192.168.1.1) IPv4 sur l'interface eth0
+## Exemple: Assigner une adresse IPv4 (ex: 192.168.1.1) sur l'interface eth0
 
 #### ifconfig
 ```
