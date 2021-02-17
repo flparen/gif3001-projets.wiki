@@ -13,6 +13,9 @@ Une installation de GNS3 sous Windows et MacOS nécessite **trois** composantes 
 # Installation
 
 1. Téléchargez les fichiers d'installation nécessaires, soit: [GNS3](https://www.gns3.com/software/download), [GNS3 VM pour VMware](https://www.gns3.com/software/download-vm) et [VMWare Workstation Player](https://www.vmware.com/ca/products/workstation-player.html).
+
+> **IMPORTANT:** assurez-vous que la version téléchargée de `GNS` et `GNS VM` sont identiques
+
 2. Installez VMware Workstation Player.
 3. Dans VMWare, ouvrez le fichier de GNS3 VM en appuyant sur **CTRL+O** et sélectionnant le fichier **_.ova_**
 4. Installez GNS3 en vous assurant d'inclure GNS3 VM dans la section **_choose components_** et VMware Workstation lorsque demandé.
