@@ -57,3 +57,6 @@ $ route -A inet6 add <ipv6_network_CIDR> gw <ipv6_gateway>
 $ ip route add <ip_network_CIDR> via <ip_gateway>
 $ ip -6 route add <ipv6_network_CIDR> via <ipv6_gateway>
 ```
+#### route par défaut
+
+Si le mot _default_ est utilisé pour <ip_network_CIDR>, une route par défaut est alors créée vers le routeur indiqué dans <ip_gateway>. Peut être utilisé pour IPv4 et IPv6.
