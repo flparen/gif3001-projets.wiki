@@ -42,7 +42,7 @@ Si vous ne l'avez pas fait durant l'installation de GNS3, vous pouvez aussi conf
 
 ![](https://github.com/flparen/gif3001-projets/blob/master/ajout_appareil_2.png)
 
-3. Téléchargez la version la plus récente de l'appareil (image .qcow2), sauvegardez-la dans le répertoire de votre choix et importez l'image à partir du dossier que vous l'avez téléchargé.
+3. Téléchargez l'image .qcow2 de [CumulusLinux 3.7.10 ici](https://ln.sync.com/dl/4e32ce5c0/gz9hwtqa-vqdbtmem-ehgpperq-u3pmqrwh), sauvegardez-la dans le répertoire de votre choix et importez l'image à partir du dossier que vous l'avez téléchargé.
 
 ![](https://github.com/flparen/gif3001-projets/blob/master/ajout_appareil_cumulus.png)
 
