@@ -24,7 +24,7 @@ net add interface swp1 ipv6 address 2001:db8:1::1/64
 ```sh
 net add routing route 2001:db8:9::/64 2001:db8:1::2
 ```
-#### Indique le préfixe IPv6 qui sera utilisé  dans  l’annonce  de  pré-fixe du routeur. Utilisé pour permettre l’autoconfiguration des interfaces IPv6 clients.
+#### Indique le préfixe IPv6 qui sera utilisé  dans  l’annonce  de  préfixe du routeur. Utilisé pour permettre l’autoconfiguration des interfaces IPv6 clients.
 ```sh
 net add interface swp1 ipv6 nd prefix 2001:db8:1::/64
 ```
@@ -38,7 +38,7 @@ net del interface swp1 ipv6 nd suppress-ra
 ```sh
 net add ospf router-id 0.0.0.1
 ```
-#### OSPFv2 est configuré avec l’aire 0sur lesinterface du routeur Cumulus VX. Vous de-vez activer OSPFv2 sur les interfaces swp1 et swp2.
+#### OSPFv2 est configuré avec l’aire 0 sur les interface du routeur Cumulus VX. Vous devez activer OSPFv2 sur les interfaces swp1 et swp2.
 ```sh
 net add interface swp1 ospf area 0.0.0.0
 ```
