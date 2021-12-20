@@ -1,13 +1,17 @@
 # Configuration du réseau IPv4
 
 #### Configure l’adresse IPv4 10.22.5.1/30 sur l’interface swp1
+
 ```sh
 net add interface swp1 ip address 10.22.5.1/30
 ```
+
 #### Ajoute une route statique vers le réseau10.22.6.0/24. Cette route indique d’acheminer les datagrammes IP vers le routeur avec l’interface 10.22.5.2
+
 ```sh
 net add routing route10.22.6.0/24 10.22.5.2
 ```
+
 #### Pour appliquer les modifications
 ```sh
 net commit
