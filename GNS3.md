@@ -8,11 +8,11 @@ Une installation de GNS3 sous Windows et MacOS nécessite **trois** composantes 
 ![Topologie de GNS3 sur une machine](https://github.com/flparen/gif3001-projets/blob/master/topologie_gns3.png)
 
 
-**Si votre poste de travail est sous Linux**, il n'est pas nécessaire d'installer de VM GNS3 ou VMware. Les instructions sont disponibles sur le site GNS3: [GNS3 Linux install](https://docs.gns3.com/docs/getting-started/installation/linux/)
+**Si votre poste de travail est sous Linux**, il n'est pas nécessaire d'installer de VM GNS3 ou VMware. Les instructions sont disponibles sur le site GNS3: [GNS3 Linux install](https://docs.gns3.com/docs/getting-started/installation/linux/){:target="_blank"}
 
 # Installation
 
-1. Téléchargez les fichiers d'installation nécessaires, soit: [GNS3](https://www.gns3.com/software/download), [GNS3 VM pour VMware](https://www.gns3.com/software/download-vm) et [VMWare Workstation Player](https://www.vmware.com/ca/products/workstation-player.html){:target="\_blank"}.
+1. Téléchargez les fichiers d'installation nécessaires, soit: [GNS3](https://www.gns3.com/software/download), [GNS3 VM pour VMware](https://www.gns3.com/software/download-vm) et [VMWare Workstation Player](https://www.vmware.com/ca/products/workstation-player.html).
 
 > **IMPORTANT:** assurez-vous que la version téléchargée de `GNS` et `GNS VM` sont identiques
 
