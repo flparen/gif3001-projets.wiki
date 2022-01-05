@@ -1,1 +1,1 @@
-test
+[[Installation GNS3|GNS3]]
