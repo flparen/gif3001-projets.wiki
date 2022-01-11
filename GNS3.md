@@ -39,7 +39,7 @@ Les instructions d'installation plus détaillées sont disponible sur la page ht
 
 3. Dans VMWare, ouvrez le fichier de GNS3 VM en appuyant sur **CTRL+O** et sélectionnant le fichier **_.ova_**
 4. Installez GNS3 en vous assurant d'inclure GNS3 VM dans la section **_choose components_** et VMware Workstation lorsque demandé.
-> **IMPORTANT** Choisissez le répertoire par défaut proposé durant l'installation de VMware pour l'emplacement des images (pour contourner une [limitation dans la version gratuite de VMware](https://docs.gns3.com/docs/getting-started/setup-wizard-gns3-vm#import-gns3-vm-into-vmware-workstation))
+> **IMPORTANT** Choisissez le répertoire par défaut proposé durant l'installation de VMware pour l'emplacement des images (pour contourner une [limitation présente dans la version gratuite de VMware](https://docs.gns3.com/docs/getting-started/setup-wizard-gns3-vm#import-gns3-vm-into-vmware-workstation))
 
 <div style="width: 40%; height: 40%">
 
