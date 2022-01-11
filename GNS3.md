@@ -62,7 +62,7 @@ Si vous ne l'avez pas fait durant l'installation de GNS3, vous pouvez aussi conf
 
 ![](img/ajout_appareil_1.png)
 
-2. Entrez dans la barre de recherche le nom de l'appareil à ajouter. Deux appareils doivent être installés: **ipterm** et **FRR**. 
+2. Entrez dans la barre de recherche le nom de l'appareil à ajouter. Pour les projets du cours, deux appareils sont requis: **ipterm** et **FRR**. 
  - ipterm est un docker Linux utilisé comme poste dans les laboratoires
  - FRR utilise le logiciel open source [FRRouting](https://frrouting.org/) pour offrir les fonctions de routage dans le laboratoire 3.
 
