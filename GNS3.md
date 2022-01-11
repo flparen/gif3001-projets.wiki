@@ -51,11 +51,13 @@ Les instructions d'installation plus détaillées sont disponible sur la page ht
 # Configuration
 
 ## Configurer GNS3 pour utiliser VMware
-Si vous ne l'avez pas fait durant l'installation de GNS3, vous pouvez aussi configurer GNS3 pour utiliser la GSN3-VM à partir du **_setup wizard_** lors du premier lancement, ou encore dans les paramètres en appuyant sur **CTRL+SHIFT+P** (**CMD+SHIFT+P**) et naviguant vers GNS3 VM.
+GNS3 doit être configuré pour utiliser la VM sous VMware. Si cette configuration n'a pas été fait durant l'installation de GNS3, elle sera lancée via un **_setup wizard_** lors du premier lancement de GNS3.  Il est également possible d'effectuer cette configuration à partir de la fenêtre des préférences de GNS3 (**CTRL+SHIFT+P** (**CMD+SHIFT+P**) et naviguant vers GNS3 VM.):
 
 1. Assurez-vous que GNS3 VM est coché.
 2. Sélectionnez comme **_Virtualization Engine_** "_VMware Workstation/player_" (Windows) ou "VMware Fusion" (MacOS).
 3. **_VM name_** doit représenter la VM de GNS3 que vous avez importé précédemment dans VMware avec le fichier **_.ova_** (ex: "GNS3 VM")
+
+![](img/GNS3_VM_prefs.png)
 
 ## Importer des appareils
 1. Dans le menu de gauche, cliquez sur **+New Template**. Assurez-vous de choisir l'option _Install an appliance from the GNS3 server (recommended)_ 
