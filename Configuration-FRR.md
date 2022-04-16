@@ -31,11 +31,6 @@ frr#
 
 # Mode commande et configuration
 
-À n'importe quel moment, il est possible d'utiliser les raccourcis pour obtenir de l'aide sur la ligne de commande:
-
-* La touche ? permet d'obtenir un résumé des commandes disponibles 
-* La touche TAB (tabulation) affiche les commandes ou options disponible selon le contexte.
-
 Lors d'une première connexion au routeur FRR, le terminal est en mode *commande* et présente une invite comme suit:
 
 ```sh
@@ -51,6 +46,35 @@ Pour modifier la configuration du routeur FRR, il est nécessaire de passer en m
 frr# configure terminal
 frr(config)#
 ```
+
+## Aide contextuelle
+
+À n'importe quel moment, il est possible d'utiliser les raccourcis pour obtenir de l'aide sur la ligne de commande:
+
+* La touche ? permet d'obtenir un résumé des commandes disponibles 
+* La touche TAB (tabulation) affiche les commandes ou options disponible selon le contexte.
+
+## Supprimer une ligne de configuration
+
+Pour effacer une ligne de configuration, il suffit d'entrer la commande à supprimer précédée par le préfixe **no**. L'exemple suivant enlève l'assignation de l'adresse 10.22.5.1/30 sur une interface
+
+```sh
+frr(config-if)# no ip address 10.22.5.1/30
+```
+
+## Sauvegarder la configuration
+
+La commande ```write memory``` sauvegarde la configuration.
+
+```
+R3# write memory
+Note: this version of vtysh never writes vtysh.conf
+Building Configuration...
+Integrated configuration saved to /etc/frr/frr.conf
+[OK]
+R3#
+```
+
 
 # Configuration IPv4
 
